@@ -1,4 +1,4 @@
-const API_KEY = "Enter yours"; 
+const API_KEY = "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"; 
 
 export const getRecommendations = async (userQuery, allProducts) => {
   const endpoint = "https://api.groq.com/openai/v1/chat/completions";
